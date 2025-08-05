@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web介绍 - 现代网站设计与功能</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        dark: '#1E293B',
+                        light: '#F8FAFC'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .transition-custom {
+                transition: all 0.3s ease;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark">
+    <!-- 导航栏 -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 transition-custom">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary flex items-center">
+                <<i class="fa fa-globe mr-2"></</i>WebIntro
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-primary transition-custom">关于网站</a>
+                <a href="#features" class="hover:text-primary transition-custom">核心特点</a>
+                <a href="#functions" class="hover:text-primary transition-custom">主要功能</a>
+                <a href="#contact" class="hover:text-primary transition-custom">联系我们</a>
+            </div>
+            <button class="md:hidden text-xl">
+                <<i class="fa fa-bars"></</i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <header class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-primary/5 to-secondary/5">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight text-shadow mb-4">
+                    现代网站设计<br>
+                    <span class="text-primary">赋能数字体验</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                    一个优秀的网站不仅是品牌的数字名片，更是连接用户与服务的桥梁，融合美学设计与实用功能的完美载体。
+                </p>
+                <a href="#features" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-medium transition-custom inline-flex items-center">
+                    了解更多 <<i class="fa fa-arrow-right ml-2"></</i>
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://picsum.photos/id/0/600/400" alt="现代网站展示" class="rounded-xl shadow-lg w-full max-w-lg mx-auto">
+            </div>
+        </div>
+    </header>
+
+    <!-- 关于网站 -->
+    <section id="about" class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">关于现代网站</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">在数字时代，网站已成为个人与企业不可或缺的存在，承载着信息传递、品牌展示与用户互动的重要功能。</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-md p-8 max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-primary">网站的核心价值</h3>
+                        <p class="mb-4 text-gray-700">现代网站不再只是静态的信息展示页，而是集交互、体验、数据收集于一体的动态平台，能够：</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <<i class="fa fa-check-circle text-secondary mt-1 mr-2"></</i>
+                                <span>24小时不间断展示品牌与服务</span>
+                            </li>
+                            <li class="flex items-start">
+                                <<i class="fa fa-check-circle text-secondary mt-1 mr-2"></</i>
+                                <span>跨越地域限制触达全球用户</span>
+                            </li>
+                            <li class="flex items-start">
+                                <<i class="fa fa-check-circle text-secondary mt-1 mr-2"></</i>
+                                <span>通过数据驱动优化用户体验</span>
+                            </li>
+                            <li class="flex items-start">
+                                <<i class="fa fa-check-circle text-secondary mt-1 mr-2"></</i>
+                                <span>建立与用户的长期互动关系</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="https://picsum.photos/id/180/500/300" alt="网站价值展示" class="rounded-lg w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心特点 -->
+    <section id="features" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">核心特点</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">优秀的网站具备以下关键特征，确保用户体验与功能实现的完美平衡。</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 特点1 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-custom">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <<i class="fa fa-mobile text-2xl text-primary"></</i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">响应式设计</h3>
+                    <p class="text-gray-600">适配各种设备屏幕尺寸，从手机、平板到桌面电脑，提供一致的优质体验。</p>
+                </div>
+                
+                <!-- 特点2 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-custom">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <<i class="fa fa-bolt text-2xl text-primary"></</i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">极速加载</h3>
+                    <p class="text-gray-600">优化代码与资源，确保页面快速加载，减少用户等待时间，提升满意度。</p>
+                </div>
+                
+                <!-- 特点3 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-custom">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <<i class="fa fa-search text-2xl text-primary"></</i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">SEO友好</h3>
+                    <p class="text-gray-600">符合搜索引擎优化标准，帮助网站在搜索结果中获得更好的排名，增加曝光率。</p>
+                </div>
+                
+                <!-- 特点4 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-custom">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <<i class="fa fa-lock text-2xl text-primary"></</i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">安全可靠</h3>
+                    <p class="text-gray-600">采用先进的安全技术，保护用户数据与网站内容，防范网络威胁。</p>
+                </div>
+                
+                <!-- 特点5 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-custom">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <<i class="fa fa-users text-2xl text-primary"></</i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">用户友好</h3>
+                    <p class="text-gray-600">直观的导航结构与清晰的视觉层次，让用户轻松找到所需信息，完成操作。</p>
+                </div>
+                
+                <!-- 特点6 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 hover:shadow-md transition-custom">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                        <<i class="fa fa-cogs text-2xl text-primary"></</i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">易于维护</h3>
+                    <p class="text-gray-600">模块化设计与清晰的代码结构，方便内容更新与功能扩展，降低维护成本。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主要功能 -->
+    <section id="functions" class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">主要功能</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">现代网站集成多种功能，满足不同场景的需求，实现多样化的业务目标。</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <img src="https://picsum.photos/id/160/600/400" alt="内容管理系统" class="rounded-xl shadow-md w-full">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-primary">内容管理系统</h3>
+                    <p class="text-gray-600 mb-6">轻松创建、编辑和发布内容，支持文本、图片、视频等多种形式，无需专业技术知识即可管理网站内容。</p>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <<i class="fa fa-check text-secondary mr-3"></</i>
+                            <span>可视化编辑器，所见即所得</span>
+                        </div>
+                        <div class="flex items-center">
+                            <<i class="fa fa-check text-secondary mr-3"></</i>
+                            <span>内容版本控制与恢复</span>
+                        </div>
+                        <div class="flex items-center">
+                            <<i class="fa fa-check text-secondary mr-3"></</i>
+                            <span>自定义内容分类与标签</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="md:order-2">
+                    <img src="https://picsum.photos/id/20/600/400" alt="用户交互功能" class="rounded-xl shadow-md w-full">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-2xl font-semibold mb-4 text-primary">用户交互功能</h3>
+                    <p class="text-gray-600 mb-6">建立与用户的互动渠道，收集反馈并增强参与感，提升用户粘性与忠诚度。</p>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <<i class="fa fa-check text-secondary mr-3"></</i>
+                            <span>用户注册、登录与个人中心</span>
+                        </div>
+                        <div class="flex items-center">
+                            <<i class="fa fa-check text-secondary mr-3"></</i>
+                            <span>评论、留言与反馈系统</span>
+                        </div>
+                        <div class="flex items-center">
+                            <<i class="fa fa-check text-secondary mr-3"></</i>
+                            <span>在线表单与问卷调查</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 md:py-24 bg-gradient-to-br from-primary/5 to-secondary/5">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold mb-4">联系我们</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">如果您想了解更多关于网站设计与开发的信息，或者有合作意向，欢迎与我们联系。</p>
+            </div>
+            
+            <div class="max-w-2xl mx-auto">
+                <form class="bg-white rounded-xl shadow-md p-8">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-2">姓名</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的姓名">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">邮箱</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的邮箱">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="subject" class="block text-gray-700 mb-2">主题</label>
+                        <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入咨询主题">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 mb-2">留言</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入您的留言内容"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg font-medium transition-custom">
+                        发送留言
+                    </button>
+                </form>
+                
+                <div class="mt-12 text-center">
+                    <div class="flex justify-center space-x-6 mb-6">
+                        <a href="#" class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-custom">
+                            <<i class="fa fa-weixin"></</i>
+                        </a>
+                        <a href="#" class="w-12
